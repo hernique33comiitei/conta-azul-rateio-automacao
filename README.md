@@ -2,7 +2,7 @@
 
 Integração com a API da Conta Azul para lançamento de contas a pagar com rateio por centro de custo. O usuário cola os dados da planilha diretamente na interface, seleciona fornecedor e conta financeira, e o sistema registra o evento financeiro automaticamente.
 
-<video src="media/demo.mp4" controls width="100%"></video>
+https://github.com/user-attachments/assets/43277d62-aaa8-47d7-8056-76eb6db99f70
 
 ---
 
